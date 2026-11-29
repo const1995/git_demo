@@ -3,12 +3,14 @@ import java.io.Console;
 class my_class {
     my_class(){
         System.out.println("develop branch");
+        System.out.println("not fetch!");
     }
 }
 
 class feature_01{
     feature_01(){
         System.out.println("feature_01");
+        System.out.println("not fetch!");
     }
 }
 public class git_demo {
